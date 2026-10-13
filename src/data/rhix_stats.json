@@ -1,31 +1,31 @@
 {
-  "as_of": "2026-09-04",
+  "as_of": "2026-10-12",
   "inception_date": "2025-01-03",
   "benchmark_ticker": "IMOEX",
   "returns": {
     "1m": {
-      "index": -2.94,
-      "benchmark": -0.7
+      "index": 0.61,
+      "benchmark": 1.18
     },
     "3m": {
-      "index": -6.6,
-      "benchmark": -12.66
+      "index": 8.8,
+      "benchmark": 10.38
     },
     "ytd": {
-      "index": -16.95,
-      "benchmark": -18.27
+      "index": -16.5,
+      "benchmark": -13.35
     },
     "1y": {
-      "index": -10.7,
-      "benchmark": -21.59
+      "index": -6.64,
+      "benchmark": -7.27
     },
     "inception": {
-      "index": 6.13,
-      "benchmark": -20.33
+      "index": 6.7,
+      "benchmark": -15.54
     }
   },
-  "ann_vol_pct": 21.19,
-  "bench_ann_vol_pct": 22.81,
+  "ann_vol_pct": 20.83,
+  "bench_ann_vol_pct": 22.87,
   "max_drawdown": {
     "value_pct": -32.44,
     "peak_date": "2026-02-02",
@@ -36,11 +36,11 @@
     "peak_date": "2025-02-25",
     "trough_date": "2026-07-17"
   },
-  "beta": 0.551,
-  "sharpe": -0.909,
-  "bench_sharpe": -2.113,
-  "sortino": 0.266,
-  "calmar": 0.112,
+  "beta": 0.534,
+  "sharpe": -0.958,
+  "bench_sharpe": -1.882,
+  "sortino": 0.285,
+  "calmar": 0.115,
   "rf_instrument": "CBR Key Rate (annual, end-of-month)",
   "rf_frequency": "monthly",
   "rf_type": "nominal"

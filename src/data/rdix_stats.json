@@ -1,31 +1,31 @@
 {
-  "as_of": "2026-09-04",
+  "as_of": "2026-10-12",
   "inception_date": "2018-08-01",
   "benchmark_ticker": "MCFTRR",
   "returns": {
     "1m": {
-      "index": -1.4,
-      "benchmark": -2.28
+      "index": 2.38,
+      "benchmark": -1.41
     },
     "3m": {
-      "index": -7.48,
-      "benchmark": -10.78
+      "index": 16.29,
+      "benchmark": 10.87
     },
     "ytd": {
-      "index": -14.4,
-      "benchmark": -14.2
+      "index": -12.45,
+      "benchmark": -9.82
     },
     "1y": {
-      "index": -17.34,
-      "benchmark": -17.04
+      "index": -6.37,
+      "benchmark": -3.21
     },
     "inception": {
-      "index": 87.35,
-      "benchmark": 62.73
+      "index": 91.62,
+      "benchmark": 71.03
     }
   },
-  "ann_vol_pct": 23.79,
-  "bench_ann_vol_pct": 26.92,
+  "ann_vol_pct": 23.75,
+  "bench_ann_vol_pct": 26.85,
   "max_drawdown": {
     "value_pct": -46.36,
     "peak_date": "2024-05-17",
@@ -37,10 +37,10 @@
     "trough_date": "2022-09-26"
   },
   "beta": 0.755,
-  "sharpe": -2.048,
-  "bench_sharpe": -1.597,
-  "sortino": 0.33,
-  "calmar": 0.174,
+  "sharpe": -2.079,
+  "bench_sharpe": -1.396,
+  "sortino": 0.342,
+  "calmar": 0.178,
   "rf_instrument": "CBR Key Rate (annual, end-of-month)",
   "rf_frequency": "monthly",
   "rf_type": "nominal"
