@@ -300,6 +300,66 @@
             "p": "With the Bank of Russia key rate at 14.00%, the longer issues trade about 18 percentage points above it. 002Р-01 closed June at 99.4, a 17.2% yield, and has fallen since: 92.1 at the end of September, 87.3 on 4 December, 82.1 on 18 December. On 3 December Эксперт РА lowered LSR's rating from ruA to ruA-, outlook stable, and lowered its bond ratings to match. Over the same months the H1 2026 statements reported the 46 805 mn impairment on the subsidiary sold to a related party and equity nearly halved, to 72 938 mn."
           },
           {
+            "h": "What the debt costs"
+          },
+          {
+            "p": "The statements give an effective rate for each fixed and floating line of borrowings at 31 December 2025, the latest date with a breakdown. Weighted by balance, they average as below; the same weighting over unsecured debt gives 16.78%, the figure LSR itself reports for that date. The Bank of Russia key rate was then 16.00%."
+          },
+          {
+            "table": {
+              "head": [
+                "Layer",
+                "Balance, mn",
+                "Effective rate",
+                "Contractual rate"
+              ],
+              "rows": [
+                [
+                  "Project finance",
+                  "173 066",
+                  "18.26%",
+                  "fixed 0.01% to 16.55%; floating key rate plus 2.65% to 6.20%"
+                ],
+                [
+                  "Secured bank loans",
+                  "102 130",
+                  "17.91%",
+                  "fixed 13.90% to 20.95%; floating up to key rate plus 6.14%"
+                ],
+                [
+                  "Unsecured bank loans",
+                  "43 283",
+                  "18.32%",
+                  "key rate plus 1.20% to 3.58%"
+                ],
+                [
+                  "Bonds",
+                  "25 000",
+                  "14.40%",
+                  "fixed coupons, 8.00% to 24.00%"
+                ],
+                [
+                  "Reconstruction loans",
+                  "20 243",
+                  "20.61%",
+                  "4.00% to 4.50%, state-subsidised"
+                ],
+                [
+                  "Total",
+                  "364 132",
+                  "18.01%",
+                  ""
+                ]
+              ]
+            }
+          },
+          {
+            "p": "The effective rate is the one IFRS charges to the income statement, and for a subsidised loan it is the market rate the loan would have carried without the subsidy, not what is paid. For the reconstruction loans LSR pays 4.00% to 4.50% in cash against 20.61% effective, and on project finance the cash rate falls towards 0.01% as escrow covers the loan. For the other three layers the two rates are close."
+          },
+          {
+            "p": "What LSR pays in cash is better read from interest paid against average borrowings: 30 532 mn in 2025, or 9.8%, and 24 558 mn in the first half of 2026, 13.5% annualised. The cash cost rose by 3.7 percentage points in six months while the key rate fell from 16.00% to 14.00%; the statements do not break down why. The bonds in issue yield 31.5% to 32.2% at 18 December 2026, against 14.40% effective on the bonds on the balance sheet."
+          },
+          {
             "h": "Rates and refinancing"
           },
           {
@@ -436,6 +496,66 @@
           },
           {
             "p": "При ключевой ставке Банка России 14,00% длинные выпуски торгуются примерно на 18 процентных пунктов выше неё. 002Р-01 закончил июнь на 99,4 при доходности 17,2% и с тех пор снижается: 92,1 в конце сентября, 87,3 на 4 декабря, 82,1 на 18 декабря. 3 декабря «Эксперт РА» понизил рейтинг ЛСР с ruA до ruA-, прогноз стабильный, и так же понизил рейтинги облигаций. За те же месяцы вышла отчётность за первое полугодие 2026 года с обесценением 46 805 млн рублей по дочерней компании, проданной связанной стороне, и почти вдвое меньшим капиталом — 72 938 млн."
+          },
+          {
+            "h": "Сколько стоит долг"
+          },
+          {
+            "p": "Отчётность приводит эффективную ставку по каждой фиксированной и плавающей части кредитов и займов на 31 декабря 2025 года — это последняя дата с такой разбивкой. Средневзвешенные по остаткам значения приведены ниже; тот же расчёт по необеспеченному долгу даёт 16,78%, ровно столько, сколько указывает сама ЛСР на эту дату. Ключевая ставка Банка России тогда составляла 16,00%."
+          },
+          {
+            "table": {
+              "head": [
+                "Слой",
+                "Остаток, млн",
+                "Эффективная ставка",
+                "Ставка по договору"
+              ],
+              "rows": [
+                [
+                  "Проектное финансирование",
+                  "173 066",
+                  "18,26%",
+                  "фиксированная 0,01–16,55%; плавающая ключевая плюс 2,65–6,20%"
+                ],
+                [
+                  "Обеспеченные банковские кредиты",
+                  "102 130",
+                  "17,91%",
+                  "фиксированная 13,90–20,95%; плавающая до ключевой плюс 6,14%"
+                ],
+                [
+                  "Необеспеченные банковские кредиты",
+                  "43 283",
+                  "18,32%",
+                  "ключевая плюс 1,20–3,58%"
+                ],
+                [
+                  "Облигации",
+                  "25 000",
+                  "14,40%",
+                  "фиксированные купоны 8,00–24,00%"
+                ],
+                [
+                  "Кредиты на реконструкцию",
+                  "20 243",
+                  "20,61%",
+                  "4,00–4,50%, субсидируются государством"
+                ],
+                [
+                  "Итого",
+                  "364 132",
+                  "18,01%",
+                  ""
+                ]
+              ]
+            }
+          },
+          {
+            "p": "Эффективная ставка — та, по которой МСФО начисляет процентный расход, и для льготного кредита это рыночная ставка, которую он имел бы без субсидии, а не фактическая выплата. По кредитам на реконструкцию ЛСР платит 4,00–4,50% при эффективной ставке 20,61%, а по проектному финансированию фактическая ставка снижается к 0,01% по мере покрытия кредита эскроу. По остальным трём слоям обе ставки близки."
+          },
+          {
+            "p": "Фактическую стоимость долга лучше видно по уплаченным процентам к среднему долгу: 30 532 млн рублей в 2025 году, или 9,8%, и 24 558 млн за первое полугодие 2026 года, 13,5% в годовом выражении. За полгода стоимость выросла на 3,7 процентного пункта, хотя ключевая ставка снизилась с 16,00% до 14,00%; отчётность не объясняет почему. Облигации в обращении на 18 декабря 2026 года торгуются с доходностью 31,5–32,2% при эффективной ставке 14,40% по облигациям на балансе."
           },
           {
             "h": "Ставки и рефинансирование"
