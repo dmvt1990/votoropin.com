@@ -44,7 +44,7 @@ export interface Fundamentals {
   // A longer section for an issuer whose numbers need a mechanism explained
   // before they can be read (LSR's escrow accounts). Written in the issuer's
   // ritix-fa config, rendered by the constituent page when present.
-  explainer?: { en: Explainer; ru: Explainer } | null;
+  explainer?: { en: Explainer; ru: Explainer }[] | null;
   coverage: { pnl: boolean; bs: boolean; cf: boolean; market: boolean; ltm: boolean };
   sections: FundSection[];
 }

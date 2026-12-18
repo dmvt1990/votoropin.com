@@ -81,7 +81,7 @@ const gaps = [
   !data.coverage.cf && T.gapNoCf,
 ].filter(Boolean) as string[];
 const issuerNote = data.note ? (ru ? data.note.ru : data.note.en) : null;
-const explainer = data.explainer ? (ru ? data.explainer.ru : data.explainer.en) : null;
+const explainers = (data.explainer ?? []).map((e) => (ru ? e.ru : e.en));
 // The explainer is written with Russian digit grouping ("217 501"). English
 // pages group with a comma like the table above; Russian ones keep the space
 // but make it non-breaking so a figure never wraps across a line.
@@ -115,8 +115,8 @@ const title = `${data.ticker} — ${company}`;
     <FundamentalsTable data={data} />
   </section>
 
-  <!-- ── ISSUER EXPLAINER (optional) ────────────────────────────────────── -->
-  {explainer && (
+  <!-- ── ISSUER EXPLAINERS (optional, in order) ─────────────────────────── -->
+  {explainers.map((explainer) => (
     <section class="border-t border-rule">
       <div class="container-narrow py-20">
         <div class="section-label">{explainer.label}</div>
@@ -153,7 +153,7 @@ const title = `${data.ticker} — ${company}`;
         </div>
       </div>
     </section>
-  )}
+  ))}
 
   <!-- ── DEFINITIONS ────────────────────────────────────────────────────── -->
   <section class="bg-bg-sunken border-t border-rule">
