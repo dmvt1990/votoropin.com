@@ -81,6 +81,12 @@ const gaps = [
   !data.coverage.cf && T.gapNoCf,
 ].filter(Boolean) as string[];
 const issuerNote = data.note ? (ru ? data.note.ru : data.note.en) : null;
+const explainer = data.explainer ? (ru ? data.explainer.ru : data.explainer.en) : null;
+// The explainer is written with Russian digit grouping ("217 501"). English
+// pages group with a comma like the table above; Russian ones keep the space
+// but make it non-breaking so a figure never wraps across a line.
+const grp = (s: string) =>
+  s.replace(/(\d) (?=\d{3}(?!\d))/g, ru ? "$1\u00a0" : "$1,");
 const indexHref = `/indices/${Astro.params.index}`;
 const title = `${data.ticker} — ${company}`;
 ---
@@ -108,6 +114,46 @@ const title = `${data.ticker} — ${company}`;
 
     <FundamentalsTable data={data} />
   </section>
+
+  <!-- ── ISSUER EXPLAINER (optional) ────────────────────────────────────── -->
+  {explainer && (
+    <section class="border-t border-rule">
+      <div class="container-narrow py-20">
+        <div class="section-label">{explainer.label}</div>
+        <h2 class="display font-normal text-[28px] tracking-tight m-0 mb-8">{explainer.title}</h2>
+        <div class="flex flex-col gap-5 text-[16px] leading-relaxed text-ink-soft">
+          {explainer.blocks.map((b) =>
+            "p" in b ? (
+              <p class="m-0">{grp(b.p)}</p>
+            ) : "h" in b ? (
+              <h3 class="font-display text-[20px] font-normal text-ink mt-6 mb-0">{b.h}</h3>
+            ) : (
+              <div class="bg-bg border border-rule overflow-x-auto">
+                <table class="w-full border-collapse min-w-[560px]">
+                  <thead>
+                    <tr class="bg-bg-sunken">
+                      {b.table.head.map((h) => (
+                        <th class="text-left px-4 py-3 text-[11px] uppercase tracking-wider2 text-ink-mute font-medium border-b border-rule align-bottom">{grp(h)}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {b.table.rows.map((r) => (
+                      <tr class="border-b border-rule last:border-b-0 align-top">
+                        {r.map((c, i) => (
+                          <td class={`px-4 py-3 text-[14px] leading-snug ${i === 0 ? "font-medium text-ink" : "text-ink-soft"}`}>{grp(c)}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )
+          )}
+        </div>
+      </div>
+    </section>
+  )}
 
   <!-- ── DEFINITIONS ────────────────────────────────────────────────────── -->
   <section class="bg-bg-sunken border-t border-rule">

@@ -47,8 +47,128 @@
     "ltm": true
   },
   "note": {
-    "en": "LSR's own website carries no financial statements after mid-2022. Every figure here comes from the IFRS statements it files with Interfax's disclosure centre (e-disclosure.ru, company 4834): audited for 2023 to 2025, unaudited for the half to 30 June 2026. 2023's balance sheet is taken as restated in the 2024 statements, which cut total assets from 475 601 to 457 565 for a change in accounting policy. Net debt on the main line is the definition every constituent shares: borrowings plus lease liabilities, less cash. For a Russian developer that overstates it. Buyers pay into escrow accounts at an authorised bank, off LSR's balance sheet until a building is finished, and that money repays the project finance raised against it. At 31 December 2025 escrow held 217 501 against 173 066 of project finance, so the memo block takes the whole of the latter out: net debt falls from 338 736 to 165 670, and leverage from 5.5x EBITDA to 2.7x. Escrow beyond the loan is not netted against corporate debt it does not repay. Free cash flow is negative for the same reason. IFRS operating cash flow excludes escrow inflows, so it carries the cost of building homes whose sale proceeds are still in escrow. In 2025 escrow balances grew by 79 602; LSR's own operating cash flow including escrow is −30 094, against −109 696 on the IFRS line used here. The trailing column is dominated by one transaction. In February 2026 LSR sold a wholly owned subsidiary to another related party for 2 950. Its net assets were 44 933, including 20 238 of cash, and the 46 805 impairment sits in other expenses inside operating profit. That is why trailing EBITDA is 10 132 and the half shows a loss of 57 554. Without the impairment, trailing EBITDA would be about 56 900. Trailing dividends are nil because the 78-rouble payment for 2025 (8 036 in total) went out in July 2026, after the window closed. Market capitalisation is struck on shares outstanding at each period end: 103 030 215 issued less treasury shares of 3 049 117, 2 299 456 and 3 229 456 at the 2023, 2024 and 2025 year ends, and 3 229 456 at 30 June 2026. The weighted average behind P/E differs most in 2023, at 92.0 mn: during that year LSR transferred about 22 mn treasury shares to the group's ultimate beneficiary under a motivation programme. The 2023 diluted count is 102.6 mn. LSR prints no diluted count for 2025 or 2026, so that cell is left blank rather than filled with the basic one. The trailing column prices the 30 June count at the latest close, so it does not reflect the buyback LSR announced on 28 October 2026. Lease liabilities are land-plot leases, carried inside payables rather than on a line of their own.",
-    "ru": "На собственном сайте «Группы ЛСР» нет финансовой отчётности после середины 2022 года. Все цифры здесь взяты из отчётности по МСФО, которую компания раскрывает через центр раскрытия «Интерфакса» (e-disclosure.ru, компания 4834): аудированной за 2023–2025 годы и неаудированной за полугодие до 30 июня 2026 года. Баланс за 2023 год взят в пересчитанном виде из отчётности за 2024 год: из-за изменения учётной политики итог активов снижен с 475 601 до 457 565. Чистый долг в основной строке считается так же, как у всех эмитентов индекса: кредиты и займы плюс обязательства по аренде за вычетом денежных средств. Для российского девелопера это завышенная оценка. Покупатели платят на эскроу-счета в уполномоченном банке, эти деньги находятся за балансом ЛСР до ввода дома и погашают выданное под него проектное финансирование. На 31 декабря 2025 года на эскроу было 217 501 при проектном финансировании 173 066, поэтому в справочном блоке оно исключено целиком: чистый долг снижается с 338 736 до 165 670, а долговая нагрузка — с 5,5 до 2,7 EBITDA. Эскроу сверх суммы кредита не вычитается из корпоративного долга, который оно не погашает. Свободный денежный поток отрицателен по той же причине. Операционный денежный поток по МСФО не включает поступления на эскроу, поэтому в нём есть затраты на строительство домов, деньги за которые ещё лежат на эскроу. В 2025 году остатки на эскроу выросли на 79 602; операционный поток с учётом эскроу, по данным самой ЛСР, составил −30 094 против −109 696 по МСФО, который используется здесь. Колонка LTM определяется одной сделкой. В феврале 2026 года ЛСР продала стопроцентную дочернюю компанию прочей связанной стороне за 2 950. Её чистые активы составляли 44 933, в том числе 20 238 денежных средств, а обесценение в 46 805 отражено в прочих расходах внутри операционной прибыли. Поэтому EBITDA за последние двенадцать месяцев равна 10 132, а полугодие закрыто с убытком 57 554. Без обесценения EBITDA LTM составила бы около 56 900. Дивиденды в колонке LTM нулевые: выплата за 2025 год по 78 рублей на акцию (8 036 в сумме) прошла в июле 2026 года, уже после окончания периода. Капитализация считается по акциям в обращении на конец каждого периода: 103 030 215 размещённых за вычетом собственных акций — 3 049 117, 2 299 456 и 3 229 456 на конец 2023, 2024 и 2025 годов и 3 229 456 на 30 июня 2026 года. Средневзвешенное количество для P/E сильнее всего отличается в 2023 году, 92,0 млн: в течение того года ЛСР передала около 22 млн собственных акций конечному бенефициару группы в рамках программы мотивации. Разводнённое количество за 2023 год — 102,6 млн. За 2025 и 2026 годы ЛСР не раскрывает разводнённое количество, поэтому ячейка оставлена пустой, а не заполнена базовым. В колонке LTM количество на 30 июня умножено на последнюю цену закрытия, так что выкуп акций, объявленный ЛСР 28 октября 2026 года, в ней не учтён. Обязательства по аренде — это аренда земельных участков; они отражены в составе кредиторской задолженности, а не отдельной строкой."
+    "en": "LSR's own website carries no financial statements after mid-2022. Every figure here comes from the IFRS statements it files with Interfax's disclosure centre (e-disclosure.ru, company 4834): audited for 2023 to 2025, unaudited for the half to 30 June 2026. 2023's balance sheet is taken as restated in the 2024 statements, which cut total assets from 475 601 to 457 565 for a change in accounting policy. Net debt on the main line and free cash flow are on the definitions every constituent shares, and for a developer selling through escrow accounts both read worse than the business is. The section on escrow below explains why and gives the adjusted figures. The trailing column is dominated by one transaction. In February 2026 LSR sold a wholly owned subsidiary to another related party for 2 950. Its net assets were 44 933, including 20 238 of cash, and the 46 805 impairment sits in other expenses inside operating profit. That is why trailing EBITDA is 10 132 and the half shows a loss of 57 554. Without the impairment, trailing EBITDA would be about 56 900. Trailing dividends are nil because the 78-rouble payment for 2025 (8 036 in total) went out in July 2026, after the window closed. Market capitalisation is struck on shares outstanding at each period end: 103 030 215 issued less treasury shares of 3 049 117, 2 299 456 and 3 229 456 at the 2023, 2024 and 2025 year ends, and 3 229 456 at 30 June 2026. The weighted average behind P/E differs most in 2023, at 92.0 mn: during that year LSR transferred about 22 mn treasury shares to the group's ultimate beneficiary under a motivation programme. The 2023 diluted count is 102.6 mn. LSR prints no diluted count for 2025 or 2026, so that cell is left blank rather than filled with the basic one. The trailing column prices the 30 June count at the latest close, so it does not reflect the buyback LSR announced on 28 October 2026. Lease liabilities are land-plot leases, carried inside payables rather than on a line of their own.",
+    "ru": "На собственном сайте «Группы ЛСР» нет финансовой отчётности после середины 2022 года. Все цифры здесь взяты из отчётности по МСФО, которую компания раскрывает через центр раскрытия «Интерфакса» (e-disclosure.ru, компания 4834): аудированной за 2023–2025 годы и неаудированной за полугодие до 30 июня 2026 года. Баланс за 2023 год взят в пересчитанном виде из отчётности за 2024 год: из-за изменения учётной политики итог активов снижен с 475 601 до 457 565. Чистый долг в основной строке и свободный денежный поток считаются так же, как у всех эмитентов индекса, и у девелопера, продающего через эскроу-счета, оба выглядят хуже, чем бизнес на самом деле. Почему так и какие цифры получаются после поправки, объяснено в разделе об эскроу ниже. Колонка LTM определяется одной сделкой. В феврале 2026 года ЛСР продала стопроцентную дочернюю компанию прочей связанной стороне за 2 950. Её чистые активы составляли 44 933, в том числе 20 238 денежных средств, а обесценение в 46 805 отражено в прочих расходах внутри операционной прибыли. Поэтому EBITDA за последние двенадцать месяцев равна 10 132, а полугодие закрыто с убытком 57 554. Без обесценения EBITDA LTM составила бы около 56 900. Дивиденды в колонке LTM нулевые: выплата за 2025 год по 78 рублей на акцию (8 036 в сумме) прошла в июле 2026 года, уже после окончания периода. Капитализация считается по акциям в обращении на конец каждого периода: 103 030 215 размещённых за вычетом собственных акций — 3 049 117, 2 299 456 и 3 229 456 на конец 2023, 2024 и 2025 годов и 3 229 456 на 30 июня 2026 года. Средневзвешенное количество для P/E сильнее всего отличается в 2023 году, 92,0 млн: в течение того года ЛСР передала около 22 млн собственных акций конечному бенефициару группы в рамках программы мотивации. Разводнённое количество за 2023 год — 102,6 млн. За 2025 и 2026 годы ЛСР не раскрывает разводнённое количество, поэтому ячейка оставлена пустой, а не заполнена базовым. В колонке LTM количество на 30 июня умножено на последнюю цену закрытия, так что выкуп акций, объявленный ЛСР 28 октября 2026 года, в ней не учтён. Обязательства по аренде — это аренда земельных участков; они отражены в составе кредиторской задолженности, а не отдельной строкой."
+  },
+  "explainer": {
+    "en": {
+      "label": "Escrow accounts",
+      "title": "Why LSR's debt and cash flow read worse than the business",
+      "blocks": [
+        {
+          "p": "Since July 2019 a buyer of a flat in an unfinished Russian building does not pay the developer. Under 214-ФЗ the money goes into an escrow account at an authorised bank, and LSR cannot touch it until the building is finished. Construction is funded instead with project finance, usually from the same bank. On completion the escrow is released: the bank repays the project-finance loan first, and LSR keeps the rest."
+        },
+        {
+          "p": "The bank lends cheaply against this. Its rate falls as escrow covers more of the loan, and falls further once escrow exceeds it. LSR books that saving as a financing benefit inside revenue: 20 950 mn in 2025, part of reported revenue that is really an interest saving."
+        },
+        {
+          "h": "Three lines it distorts"
+        },
+        {
+          "p": "Escrow is off LSR's balance sheet, so three things in the table move apart from the business at once. Figures at 31 December 2025, RUB mn."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "What the statements show",
+              "What is going on"
+            ],
+            "rows": [
+              [
+                "Debt",
+                "364 132 of borrowings, including 173 066 of project finance",
+                "The project finance is fully covered by 217 501 of buyers' money in escrow, which will repay it"
+              ],
+              [
+                "Operating cash flow, 2025",
+                "−109 696",
+                "Buyers paid 79 602 into escrow in the year. Including it, LSR's own figure is −30 094"
+              ],
+              [
+                "Receivables",
+                "Contract assets and receivables up from 132 186 to 215 664",
+                "Revenue is booked as construction progresses, while the matching cash sits in escrow"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "The cycle, in the half to June 2026"
+        },
+        {
+          "p": "As buildings were completed the escrow was released. Balances fell from 217 501 to 172 400 mn, receivables from 215 664 to 155 636, project finance from 173 066 to 138 610, and operating cash flow for the half turned positive at 29 637. Nothing in the business changed: cash moved from the bank's books to LSR's."
+        },
+        {
+          "h": "How the table treats it"
+        },
+        {
+          "p": "The memo block subtracts the smaller of escrow and project finance from net debt. At the end of 2025 that takes out all 173 066 of project finance, so net debt falls from 338 736 to 165 670 mn and leverage from 5.5x EBITDA to 2.7x. It does not take out the further 44 435 of escrow, for two reasons. That money repays no loan and reaches LSR only after the building is finished and its remaining cost is paid, so netting it against bonds and corporate loans would count unbuilt flats as cash. And even the covered part depends on completion: if a project stalls, buyers get their money back and the loan stays."
+        },
+        {
+          "p": "Which figure to use depends on the question. For whether LSR can service its corporate debt, the adjusted 165 670 and 2.7x. For the claim on the business ranking ahead of shareholders, the headline 338 736, which is what enterprise value is built on: the project-finance loans are legal obligations until the buildings are delivered. Enterprise value struck on the adjusted figure would put 2025 EV/EBITDA at 3.8x rather than 6.6x."
+        }
+      ]
+    },
+    "ru": {
+      "label": "Эскроу-счета",
+      "title": "Почему долг и денежный поток ЛСР выглядят хуже, чем бизнес",
+      "blocks": [
+        {
+          "p": "С июля 2019 года покупатель квартиры в строящемся доме не платит застройщику напрямую. По 214-ФЗ деньги поступают на эскроу-счёт в уполномоченном банке, и ЛСР не может ими распоряжаться до ввода дома. Строительство финансируется проектным кредитом, обычно в том же банке. После ввода эскроу раскрывается: банк сначала погашает проектный кредит, остаток получает ЛСР."
+        },
+        {
+          "p": "Под такое покрытие банк кредитует дёшево: ставка снижается по мере того, как эскроу покрывает кредит, и снижается ещё больше, когда эскроу его превышает. ЛСР отражает эту экономию как компонент финансирования в составе выручки: 20 950 млн рублей в 2025 году. Часть отчётной выручки на деле является экономией на процентах."
+        },
+        {
+          "h": "Три искажённые строки"
+        },
+        {
+          "p": "Эскроу находится за балансом ЛСР, поэтому сразу три показателя в таблице расходятся с бизнесом. Данные на 31 декабря 2025 года, млн рублей."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Что показывает отчётность",
+              "Что происходит на деле"
+            ],
+            "rows": [
+              [
+                "Долг",
+                "364 132 кредитов и займов, из них 173 066 проектного финансирования",
+                "Проектное финансирование целиком покрыто 217 501 средств покупателей на эскроу, которые его погасят"
+              ],
+              [
+                "Операционный денежный поток, 2025",
+                "−109 696",
+                "За год покупатели внесли на эскроу 79 602. С их учётом показатель самой ЛСР составляет −30 094"
+              ],
+              [
+                "Дебиторская задолженность",
+                "Активы по договорам и дебиторская задолженность выросли со 132 186 до 215 664",
+                "Выручка признаётся по мере строительства, а соответствующие деньги лежат на эскроу"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "Цикл в первом полугодии 2026 года"
+        },
+        {
+          "p": "По мере ввода домов эскроу раскрывалось. Остатки снизились с 217 501 до 172 400 млн рублей, дебиторская задолженность с 215 664 до 155 636, проектное финансирование со 173 066 до 138 610, а операционный денежный поток за полугодие стал положительным: 29 637. В бизнесе ничего не изменилось: деньги перешли из банка к ЛСР."
+        },
+        {
+          "h": "Как это учтено в таблице"
+        },
+        {
+          "p": "В справочном блоке из чистого долга вычитается меньшая из двух величин: эскроу или проектное финансирование. На конец 2025 года это все 173 066 проектного финансирования, поэтому чистый долг снижается с 338 736 до 165 670 млн рублей, а нагрузка с 5,5 до 2,7 EBITDA. Оставшиеся 44 435 на эскроу не вычитаются, по двум причинам. Эти деньги не погашают никакой кредит и достаются ЛСР только после ввода дома и оплаты оставшихся затрат, так что вычитать их из облигаций и корпоративных кредитов значит считать непостроенные квартиры деньгами. Даже покрытая часть зависит от завершения стройки: если проект встанет, покупатели получат деньги обратно, а кредит останется."
+        },
+        {
+          "p": "Какую цифру использовать, зависит от вопроса. Чтобы оценить, может ли ЛСР обслуживать корпоративный долг, подходят скорректированные 165 670 и 2,7x. Для требований к бизнесу, стоящих впереди акционеров, подходит основная цифра 338 736, на которой построена стоимость компании: проектные кредиты остаются юридическими обязательствами до сдачи домов. Если считать стоимость компании по скорректированному долгу, EV/EBITDA за 2025 год составит 3,8x, а не 6,6x."
+        }
+      ]
+    }
   },
   "sources": [
     {
