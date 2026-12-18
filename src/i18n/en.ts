@@ -132,6 +132,10 @@ export const en = {
       lease:            "Lease liabilities",
       shares:           "Shares, weighted average basic, mn",
       shares_out:       "Shares outstanding, period end, mn",
+      escrow:           "Escrow balances",
+      project_finance:  "Project finance",
+      net_debt_ex_escrow: "Net debt, escrow-covered project finance removed",
+      nd_ex_escrow_ebitda: "— over EBITDA",
     },
     notes: {
       ebitda:         "operating profit + D&A",
@@ -151,6 +155,8 @@ export const en = {
       lease:          "included in net debt",
       short_term_investments: "netted against net debt",
       net_debt:       "borrowings and leases, less cash",
+      escrow:         "off balance sheet; repays project finance",
+      project_finance: "included in total debt",
     },
     page: {
       breadcrumbIndices: "Research prototypes",
