@@ -1,26 +1,26 @@
 // src/data/ritix-constituents.ts
 // Constituents of RITIX as of the last quarterly rebalancing.
-// Source: 2026-10-01 Q4 rebalance; weights recovered from production
+// Weights: Q4 2026 rebalance (2026-10-01); recovered from production
 // ritix_units.json (units = w / price) at the 2026-10-01 MOEX close.
 // No membership change from Q3.
-// Free-float coefficients are MOEX's published values as at 29.07.2026, applied
-// in the 2026-07-29 correction. Re-read MOEX's table at every quarterly rebalance.
+// Free-float coefficients: MOEX published table as at 25 Dec 2026, parsed
+// 2026-12-25 (Q1 2027 pre-rebalance update). Re-read at every quarterly rebalance.
 
 import type { Constituent } from "./rhix-constituents";
 
-export const RITIX_AS_OF = "2026-10-01";
+export const RITIX_AS_OF = "2026-12-25";
 
 export const RITIX_CONSTITUENTS: Constituent[] = [
-  { ticker: "YDEX", name: "Yandex (MKPAO)",         subIndustry: "Internet / Software",  sharesMillions: 0, freeFloatPct: 26, weightPct: 32.18 },
-  { ticker: "OZON", name: "Ozon Holdings",          subIndustry: "Internet / E-commerce", sharesMillions: 0, freeFloatPct: 26, weightPct: 22.27 },
-  { ticker: "HEAD", name: "HeadHunter (MKPAO)",     subIndustry: "Internet / Services",   sharesMillions: 0, freeFloatPct: 53, weightPct: 13.77 },
-  { ticker: "CNRU", name: "CIAN",                   subIndustry: "Internet / Marketplace", sharesMillions: 0, freeFloatPct: 40, weightPct: 7.49 },
-  { ticker: "POSI", name: "Positive Technologies",  subIndustry: "Cybersecurity",         sharesMillions: 0, freeFloatPct: 24, weightPct: 6.98 },
-  { ticker: "VKCO", name: "VK Company",             subIndustry: "Internet Platforms",    sharesMillions: 0, freeFloatPct: 20, weightPct: 6.03 },
-  { ticker: "ASTR", name: "Astra Group",            subIndustry: "Enterprise Software",   sharesMillions: 0, freeFloatPct: 17, weightPct: 4.60 },
-  { ticker: "SOFL", name: "Softline",               subIndustry: "IT Services",           sharesMillions: 0, freeFloatPct: 19, weightPct: 3.13 },
-  { ticker: "DIAS", name: "Diasoft",                subIndustry: "Enterprise Software",   sharesMillions: 0, freeFloatPct: 15, weightPct: 2.16 },
-  { ticker: "IVAT", name: "IVA Technologies",       subIndustry: "Enterprise Software",   sharesMillions: 0, freeFloatPct: 11, weightPct: 1.40 },
+  { ticker: "YDEX", name: "Yandex (MKPAO)",         subIndustry: "Internet / Software",    sharesMillions: 0, freeFloatPct: 26, weightPct: 32.18 },
+  { ticker: "OZON", name: "Ozon Holdings",           subIndustry: "Internet / E-commerce",  sharesMillions: 0, freeFloatPct: 26, weightPct: 22.27 },
+  { ticker: "HEAD", name: "HeadHunter (MKPAO)",      subIndustry: "Internet / Services",    sharesMillions: 0, freeFloatPct: 53, weightPct: 13.77 },
+  { ticker: "CNRU", name: "CIAN",                    subIndustry: "Internet / Marketplace", sharesMillions: 0, freeFloatPct: 37, weightPct: 7.49 },
+  { ticker: "POSI", name: "Positive Technologies",   subIndustry: "Cybersecurity",          sharesMillions: 0, freeFloatPct: 27, weightPct: 6.98 },
+  { ticker: "VKCO", name: "VK Company",              subIndustry: "Internet Platforms",     sharesMillions: 0, freeFloatPct: 25, weightPct: 6.03 },
+  { ticker: "ASTR", name: "Astra Group",             subIndustry: "Enterprise Software",    sharesMillions: 0, freeFloatPct: 16, weightPct: 4.60 },
+  { ticker: "SOFL", name: "Softline",                subIndustry: "IT Services",            sharesMillions: 0, freeFloatPct: 23, weightPct: 3.13 },
+  { ticker: "DIAS", name: "Diasoft",                 subIndustry: "Enterprise Software",    sharesMillions: 0, freeFloatPct: 16, weightPct: 2.16 },
+  { ticker: "IVAT", name: "IVA Technologies",        subIndustry: "Enterprise Software",    sharesMillions: 0, freeFloatPct: 11, weightPct: 1.40 },
 ];
 
 // Editorial sub-sector grouping used by the sub-sector map. This is a
